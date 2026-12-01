@@ -1,0 +1,13 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local run output
+/output/
+entry.txt
+
+# Editors
+.vscode/
+.idea/
+*.swp
